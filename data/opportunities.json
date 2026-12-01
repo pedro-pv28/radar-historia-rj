@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-01T17:29:47-03:00",
+    "updatedAt": "2026-12-01T20:58:50-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-01T17:29:47-03:00",
-    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-01T20:58:50-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -1007,6 +1007,34 @@
         "Notícia a conferir"
       ],
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNVlHczFZVUVHaVoxNHgyaWpsTUlzRmp2TXp5dVlfX3FBSXZnUktIOWhjbjV2WjgtdW05ekpzUnVaSENyeVRfNC1rU1lhcFFPdlpYbzF2RnVHbjlkc3p6U1FSZmdCRmI3NWNzYjB5UjZDWlJaQnBEbFk4Ri1GaTBRRGVjN1RlTHNLMEIycFo5U2otMGx2Zkk2LQ?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-01",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-bd8ce9cd3d09f9",
+      "title": "Teresina não elegeu um historiador das culpas alheias. Elegeu um prefeito - Jornal Diário do Povo",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "historiador",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkRLbktpWU5QVnZ6TjlIZm9XWUM0ZHdicFlwYXdXNzBxbWFwY2h3aTQ0WWZfSFdZUDN4dDhEMTBnSG5hbUdTb2M1ejlBU3EwMlRZc213Q0V4V2ktOTlsT2R1Mk5FakpKWjRHa2x0b0JfTUtibmpGTm9nMjlEdEV2UVVLNlVTcEp5eHcyTzdzbTVrNGZ1czBINnJLeE1uMkRxQ2g3T2I3WGZZNjM4VEZGdlF5Zw?oc=5",
       "sourceName": "Google Notícias · publicação a confirmar",
       "verifiedAt": "2026-12-01",
       "firstSeenAt": "2026-12-01",
