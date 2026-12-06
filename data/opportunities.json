@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-06T00:14:05-03:00",
+    "updatedAt": "2026-12-06T02:24:42-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-06T00:14:05-03:00",
-    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-06T02:24:42-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -853,6 +853,34 @@
       "sourceName": "Google Notícias · publicação a confirmar",
       "verifiedAt": "2026-12-05",
       "firstSeenAt": "2026-12-05",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-1816897431cd2d",
+      "title": "Evaldo Cabral de Mello conta como virou do avesso a história do Brasil - Folha de S.Paulo",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "professor",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYzhwUWxJaUw0UFBYWUxYb3l6YVVqTEdMQkozUExXTlNNdC05bEZ6V1pvd05kaEg2SGZFMlJrOGtpMUVsRmZKX3E0cGZmN1BQUTEwcERrcGVWc0VfUmpwS0hqZ2dzcHdQeXdiYTIzZXFfbUpZelhndWxqMjNHcEZndDR2ZU10X3FtcG5jVnFTYnFpNzJ1YmtGRHBaTEw1a2t4eUg1aEJjRjBaUzI5cDdRVXhVdnpWNzY2elN1akRKNHY5ejI3dXc?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-06",
+      "firstSeenAt": "2026-12-06",
       "origin": "descoberta",
       "sector": "a confirmar"
     }
