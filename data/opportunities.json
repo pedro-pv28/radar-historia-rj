@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-10T11:16:12-03:00",
+    "updatedAt": "2026-12-10T13:01:44-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-10T11:16:12-03:00",
-    "scanStatus": "18 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-10T13:01:44-03:00",
+    "scanStatus": "16 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -825,6 +825,34 @@
       "sourceName": "Google Notícias · publicação a confirmar",
       "verifiedAt": "2026-12-09",
       "firstSeenAt": "2026-12-09",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-2871a9fb36e152",
+      "title": "Morre aos 97 anos Tom Maia, artista e historiador de Guaratinguetá parente do santo Frei Galvão - G1",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "historiador",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbThEY1owazJUT3JNRDNRYTJGUDl6ZXYwUVFqeUNnRjNZNlJsMjVfd0lZU05xeHZaVE9CTXhraVcwM2JMck1qTlAwZldfckZ0TG9TSXZrNnRaN25LQmpxa3pYdDZwSTM4b0NoM0RsbE1YYld6Z0RTNEpCanRiLW1WUTZtYkMxNkp1VTEySnVRTUxMTVdLTTNGWG1maDlFZUxkTGtreGQzczF6VGRNZ3k5RzhtR1dPM0hkRUozYkdkS29pNXF5bU1tYnM3Q1UtN3lNeHcwM2RYZngxQkN2NDR2LWxiWE41eGY0NGt4OGU3M2hVOVM2LTltY1NR0gGIAkFVX3lxTE4tTmZHVVFTYmhaMlctOGdvZGQ1bkZNaUdXZ2FGRUVfSjdOa0l4R3BvendVbl9IMXVaREY3WEFVeWRueGwyQ0hMcXhWWE1NVHRqaDRTS3I3ekhSWndMU3NSdEVMb3RoODg4SVN6MnA3cTRKTkIyWUhfb0V1ZWNPMWw5NFFOd0FVQk1rYV8ySjlsVi1uV0ZWZFI4SXJKMTN1d0JXRW1ST216QnpINmdtcHlfeG9jUHNBQ0lFMlFSUlR5cXU0enQ0cmhQMDNDUDgxQUQ4RUpld3hzSElLYTBkbUFvSkdYUVBxSTBaVmc2U2JHWVNKSWJ6ajdzMnhFOWhUTU52dmt1NDFqQw?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-10",
+      "firstSeenAt": "2026-12-10",
       "origin": "descoberta",
       "sector": "a confirmar"
     }
