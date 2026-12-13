@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-13T16:37:41-03:00",
+    "updatedAt": "2026-12-13T18:23:43-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-13T16:37:41-03:00",
-    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-13T18:23:43-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -741,6 +741,34 @@
       "sourceName": "Google Notícias · publicação a confirmar",
       "verifiedAt": "2026-12-10",
       "firstSeenAt": "2026-12-10",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-4504965ec217b5",
+      "title": "Historiador comenta importância da educação antirracista - G1",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "historiador",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGo3Vl9qbE5oMFBybWpCcExDY0pXcElxUnpXOUNwQXBYLTFZLW9ZaUxiMmhBcExHU3JDWXNlT2lOcEQ0bTdyUUc2OFlNa0s4bW9Yai1nQW5yUllocFRaQnZNLUkyWVVESlJNeUV6MjFHU0lZUEdYMFZNdC0wR1NYM2kzNXRzYzZjQlBkR1MyMGdySm8zbnM4V2VOYS1WZ3NId1lFVE5YQS1pYTRZSVZfb284bDJFWWxt0gHHAUFVX3lxTE5pWUJ4LXRDY1N2UEtiQ0RLdXRZaGJjRE5ldFVFbklzeW8wZlR4U2tTcVo5UXRwbzVOX05GRDk1UVp1aDZ4N1NWRlhocHpRUEF4REtoY1Y5UXBMWE5WX2Y2VnZwY2w2Q1NOVFNnRTFPa3RSeERNd1pIVmlWNTJBUmxsQ1pFUmFGajViVFRETnB3SzdsdGZwWHByS3Fhb2VHVnlQTmRjYUhIUHAwcEl2am0yUDVLdm80ZFF1Tkpqd0RYY21LWHVFcTg?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-13",
+      "firstSeenAt": "2026-12-13",
       "origin": "descoberta",
       "sector": "a confirmar"
     }
