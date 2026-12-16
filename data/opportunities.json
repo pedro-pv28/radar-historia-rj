@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-16T00:47:39-03:00",
+    "updatedAt": "2026-12-16T12:28:53-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-16T00:47:39-03:00",
-    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-16T12:28:53-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -797,6 +797,34 @@
       "sourceName": "Google Notícias · publicação a confirmar",
       "verifiedAt": "2026-12-15",
       "firstSeenAt": "2026-12-15",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-997bc32982712e",
+      "title": "Professor de Historia no Ensino Médio: R$ 4.894 (dez/2026) - Portal Salário",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "professor",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEVzdnljMjA5d25hWXptUFpwejMtT3pEYXVncGJGcDVQY3MzeU4yVjFHQ3VXblZNak8tLVRKODBuMjl1SWIwNFR4VnFZQTFJdWZKZXpvUUNibjQ0NE10ZF9TWU00QnBhRF9ILXJrUlc5dEVkZjZlUUpORU9HYXU0eUJZTk9LU3NsRl9TSDkzdw?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16",
       "origin": "descoberta",
       "sector": "a confirmar"
     }
