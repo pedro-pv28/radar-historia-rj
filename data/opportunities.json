@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-25T18:22:39-03:00",
+    "updatedAt": "2026-12-25T23:25:49-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-25T18:22:39-03:00",
-    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-25T23:25:49-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -769,6 +769,34 @@
       "sourceName": "UERJ - PROSSIM",
       "verifiedAt": "2026-12-20",
       "firstSeenAt": "2026-12-20",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-2f8f3d4570228c",
+      "title": "Morreu José Manuel Lopes Cordeiro, historiador e investigador - CNN Portugal",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "historiador",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVDB5UlFQUHZUZmRoUGhoeTJwQTVJNGVsUGZZcWJpek9CLUk3T2hzTVJMZmZZVjJTdUdRNVNQWEx1aFpLaUlXbGV2dWF2VnI0c1I3MUJ2TlI4ZG4zdUk4Vl9VTEFLNHRieDZmM3hSNFI2SThFeTdYZEVIRDhEbS0tUkNkS2JDX0NfdUdFU0tVS0VfaGcxdi12RVBoeEJfZmtjSTdFYjRVcXNTdE50NnEtckNQMDBKeG15dThGTVNvMERmMmk2MW55cWo5dnZJZ083U0cyaTNR?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-25",
+      "firstSeenAt": "2026-12-25",
       "origin": "descoberta",
       "sector": "a confirmar"
     }
