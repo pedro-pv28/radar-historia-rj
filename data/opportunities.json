@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-29T18:19:56-03:00",
+    "updatedAt": "2026-12-29T23:47:16-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-29T18:19:56-03:00",
-    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-29T23:47:16-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 1 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -741,6 +741,34 @@
       "sourceName": "Prefeitura do Rio",
       "verifiedAt": "2026-12-27",
       "firstSeenAt": "2026-12-27",
+      "origin": "descoberta",
+      "sector": "a confirmar"
+    },
+    {
+      "id": "radar-3e2de3140eb7e7",
+      "title": "Historiador Guilherme Freitas Gomes estreia como colunista do Portal GIRO - Portal GIRO",
+      "org": "Google Notícias · publicação a confirmar",
+      "city": "Estado do Rio",
+      "region": "A confirmar",
+      "category": "historiador",
+      "type": "A confirmar",
+      "modality": "A confirmar",
+      "start": null,
+      "end": null,
+      "deadlineTime": null,
+      "slots": "Verificar edital",
+      "salary": null,
+      "education": "Consultar fonte e requisitos específicos",
+      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
+      "tags": [
+        "Novo achado",
+        "Conferir edital",
+        "Notícia a conferir"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUzFGaDVfTUJ5b1lxUjQyNTVMUVQzNm91RXQ4bG1CTEJuRi0wamFuSVNrVXB2ZUFKYkhvd2JuTExlUm05QTVqa1JOeDc2RE5odVVnTWkwcTNwblFUbVFpZi1TZC1rYlkzbW9tc1U4Q1Q2MHlnMWd0VDY4bm14VUx0VEU5MkFVNU9kOERoMlhNSmt6X2ZiUDlEQkM2c0xxb1REVndpYk9DZkxrNkpNVUVYUWgyc0M0clpGcWswTkJqeWZHZUk2VDU1dDZyLTBFOVNXZTh4NG5uVFY?oc=5",
+      "sourceName": "Google Notícias · publicação a confirmar",
+      "verifiedAt": "2026-12-29",
+      "firstSeenAt": "2026-12-29",
       "origin": "descoberta",
       "sector": "a confirmar"
     }
