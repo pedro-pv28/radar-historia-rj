@@ -2,10 +2,10 @@
   "meta": {
     "project": "Radar História RJ",
     "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-12-30T22:08:04-03:00",
+    "updatedAt": "2026-12-31T06:35:55-03:00",
     "method": "Curadoria inicial com fontes institucionais e banca oficial. Datas e condições podem mudar; prevalece o edital.",
-    "automaticScanAt": "2026-12-30T22:08:04-03:00",
-    "scanStatus": "18 fontes/consultas acessadas, 1 novos achados sem confirmação"
+    "automaticScanAt": "2026-12-31T06:35:55-03:00",
+    "scanStatus": "19 fontes/consultas acessadas, 0 novos achados sem confirmação"
   },
   "opportunities": [
     {
@@ -296,34 +296,6 @@
     }
   ],
   "discovered": [
-    {
-      "id": "radar-e02928c745fa21",
-      "title": "Prefeitura de Fortuna de Minas - MG abre processo seletivo para Professor de História - PCI Concursos",
-      "org": "Google Notícias · publicação a confirmar",
-      "city": "Estado do Rio",
-      "region": "A confirmar",
-      "category": "professor",
-      "type": "A confirmar",
-      "modality": "A confirmar",
-      "start": null,
-      "end": null,
-      "deadlineTime": null,
-      "slots": "Verificar edital",
-      "salary": null,
-      "education": "Consultar fonte e requisitos específicos",
-      "description": "Achado na varredura automática de fontes públicas. Verifique se o cargo atende à formação em História, se o edital está vigente e quais são os prazos.",
-      "tags": [
-        "Novo achado",
-        "Conferir edital",
-        "Notícia a conferir"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa2wxMDNFeUI0TkNmR1g4dnljUTBhWkgxN3I0WkVsRi13RzZmZEhWUHIzd0E2TEFpdnVXUzA4SUxKelBKZ1hCZ3VwNEZRRFd4S2ExYUV4ek9NMmJneWZLWDZlMndkUGlJWGVKbFo1ckZDM3A3ZzFBNkpiSnpxaW9IVEE4NDlQYjFhRDFMRWdMSXl1ZDhtZjZRWVJ0SE1NZnZLNXVwRVhFZnhZU2xpVDBqWVZWNm1CakhweHdrcjF2LThZZw?oc=5",
-      "sourceName": "Google Notícias · publicação a confirmar",
-      "verifiedAt": "2026-12-09",
-      "firstSeenAt": "2026-12-09",
-      "origin": "descoberta",
-      "sector": "a confirmar"
-    },
     {
       "id": "radar-2871a9fb36e152",
       "title": "Morre aos 97 anos Tom Maia, artista e historiador de Guaratinguetá parente do santo Frei Galvão - G1",
